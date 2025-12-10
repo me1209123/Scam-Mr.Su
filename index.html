@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mr Su Scammed — Warning</title>
+
+       
+    <link rel="icon" type="image/png" href="image1.png">
+    <link rel="apple-touch-icon" href="image1.png">
+    <link rel="preload" href="image1.png" as="image">
+    
+    <style>
+        :root{
+            --bg-top: #2b2928;
+            --bg-bottom: #241f20;
+            --card: #fff8f2;
+            --accent: #ffb703;
+            --danger: #d62828;
+            --muted: #6b6b6b;
+            --glass: rgba(255,255,255,0.06);
+            --shadow: 0 10px 30px rgba(0,0,0,0.45);
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+
+        html,body{
+            height:100%;
+            margin:0;
+            background: linear-gradient(180deg, var(--bg-top) 0%, #2f2b2a 40%, #1f1b1b 100%);
+            color: #fff;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+        }
+
+        .wrap{
+            min-height:100%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding:48px 20px;
+        }
+
+        .alert-card{
+            width:100%;
+            max-width:820px;
+            background: linear-gradient(180deg, rgba(255,248,242,0.98), rgba(255,244,238,0.96));
+            color: #2a1f1a;
+            border-radius:14px;
+            box-shadow: var(--shadow);
+            display:flex;
+            gap:28px;
+            padding:32px;
+            align-items:center;
+            border-left:8px solid var(--accent);
+        }
+
+        .icon{
+            flex:0 0 120px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+
+        .icon .circle{
+            width:96px;
+            height:96px;
+            border-radius:50%;
+            background: radial-gradient(circle at 30% 20%, #fff9f6, #ffd7a8);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow: 0 6px 18px rgba(214, 120, 24, 0.18), inset 0 -4px 10px rgba(0,0,0,0.06);
+            border:3px solid rgba(0,0,0,0.04);
+        }
+
+        .icon svg{
+            width:48px;
+            height:48px;
+        }
+
+        .content{
+            flex:1 1 auto;
+        }
+
+        h1{
+            margin:0 0 8px 0;
+            font-size:1.6rem;
+            letter-spacing: -0.02em;
+        }
+
+        p.lead{
+            margin:0 0 14px 0;
+            color:#3d2f2b;
+            font-weight:600;
+        }
+
+        p.detail{
+            margin:0 0 18px 0;
+            color:var(--muted);
+            line-height:1.45;
+        }
+
+        ul.suggestions{
+            margin:0 0 18px 0;
+            padding-left:18px;
+            color:#3a2e2a;
+        }
+
+        .actions{
+            display:flex;
+            gap:10px;
+            flex-wrap:wrap;
+            align-items:center;
+        }
+
+        .btn{
+            display:inline-flex;
+            align-items:center;
+            gap:8px;
+            padding:10px 14px;
+            border-radius:8px;
+            font-weight:600;
+            cursor:pointer;
+            text-decoration:none;
+            border:0;
+            box-shadow:none;
+        }
+
+        .btn-primary{
+            background: linear-gradient(180deg, #ff8a00, #ff6b00);
+            color:white;
+            box-shadow: 0 6px 18px rgba(255,107,0,0.18);
+        }
+
+        .btn-ghost{
+            background:transparent;
+            color:#5a4b44;
+            border:1px solid rgba(90,75,68,0.12);
+        }
+
+        .notice{
+            display:inline-block;
+            font-size:0.85rem;
+            color:#7a5b4f;
+            padding:8px 10px;
+            background: rgba(255,219,179,0.35);
+            border-radius:8px;
+        }
+
+        @media (max-width:640px){
+            .alert-card{ flex-direction:column; align-items:flex-start; padding:20px; border-left-width:6px; }
+            .icon{ order:0; }
+            .content{ width:100%; }
+            h1{ font-size:1.25rem; }
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap" role="main">
+        <section class="alert-card" role="alert" aria-labelledby="alert-title" aria-describedby="alert-desc">
+            <div class="icon" aria-hidden="true">
+                <div class="circle">
+                    <!-- Warning SVG -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#b33a03" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="content">
+                <h1 id="alert-title">Warning — Potential Fraud Detected</h1>
+                <p class="lead" id="alert-desc">Mr Su has been scammed by a fraudulent website. Please be cautious and verify the authenticity of websites before making any transactions.</p>
+
+                <p class="detail">If you or someone you know interacted with this site, follow these steps immediately to reduce risk:</p>
+                <ul class="suggestions">
+                    <li>Stop any ongoing transactions or payments linked to the site.</li>
+                    <li>Change passwords for accounts that may have been used and enable 2FA.</li>
+                    <li>Contact your bank or payment provider to report possible fraud.</li>
+                </ul>
+
+                <div class="actions">
+                    <a class="btn btn-primary" href="#" onclick="alert('Open security guidance'); return false;">Get safety guidance</a>
+                    <a class="btn btn-ghost" href="#" onclick="alert('Report this site'); return false;">Report fraudulent site</a>
+                    <span class="notice">Do not share personal info or OTPs.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
